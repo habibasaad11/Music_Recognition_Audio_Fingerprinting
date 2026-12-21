@@ -35,22 +35,6 @@ More details and the full parameter table: [`docs/theory.md`](docs/theory.md).
 
 Sampling and the Nyquist theorem, anti-aliasing and resampling, windowing (Hann) and spectral leakage, DFT / FFT, STFT and spectrograms, time–frequency resolution trade-off, local-maximum (peak) detection.
 
-## Quick start: web app
-
-Requires Chrome (or another browser with microphone access).
-
-```bash
-cd web
-python -m http.server 8000      # on Windows you can double-click start.bat
-```
-
-The web app has two modes:
-
-1. **Admin mode** (`http://localhost:8000/index.html?admin=1`, or `start_admin.bat`): add your audio files (mp3, wav, flac, ogg), then press **Export database.json** and place the downloaded file next to `index.html`.
-2. **Presentation mode** (`http://localhost:8000/index.html`, or `start.bat`): the database is loaded from `database.json` automatically and no upload controls are shown. Press **Listen & identify** and play a song near the microphone. You can also use **Or identify a file**.
-
-> Microphone access requires `localhost` or HTTPS, so open the page through the local server and not by double-clicking `index.html`.
-
 ## Quick start: Python desktop app
 
 ```bash
