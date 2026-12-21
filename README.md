@@ -6,7 +6,6 @@ The same algorithm is implemented twice:
 
 | Version | Folder | Stack |
 |---|---|---|
-| **Web app** (main demo) | [`web/`](web) | HTML + JavaScript, runs in Chrome, no installation |
 | **Desktop app** | [`python/`](python) | Python, NumPy, SciPy, Matplotlib, Tkinter |
 
 ![Screenshot of the web app](docs/screenshot.png)
@@ -93,11 +92,6 @@ mini-shazam/
 ├── docs/
 │   ├── theory.md              # algorithm and DSP background
 │   └── screenshot.png
-├── web/
-│   ├── index.html             # UI, microphone recording, plots
-│   ├── dsp.js                 # FFT, STFT, peaks, hashing, matching
-│   ├── start.bat
-│   └── start_admin.bat
 ├── python/
 │   ├── shazam_core.py         # DSP core
 │   ├── app.py                 # Tkinter desktop app
@@ -122,11 +116,9 @@ Larger databases with an on-disk index, better robustness to strong noise and re
 
 ## Team
 
-- [Team name]
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Member 4]
+- [DOUBLETROUBLE]
+- [HABIBA SAAD]
+- [RANA ASKAR]
 
 ## License
 
